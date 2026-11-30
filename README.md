@@ -10,11 +10,11 @@ Modular, theme-first CSS variable system that works with `data-*` attributes for
 
 ## 🚀 Live Demo & CDN
 
-- **Live Demo:** [palette.css Demo](https://eneskeremaydin.com.tr/palette.css/site/index.html)
+- **Live Demo:** [palette.css Demo](https://eneskeremaydin.github.io/palette.css/site/index.html)
 - **CDN Usage:**
   ```html
-  <link rel="stylesheet" href="https://eneskeremaydin.com.tr/palette.css/palette.css">
-  <script src="https://eneskeremaydin.com.tr/palette.css/theme-loader.js"></script>
+  <link rel="stylesheet" href="https://eneskeremaydin.github.io/palette.css/palette.css">
+  <script src="https://eneskeremaydin.github.io/palette.css/theme-loader.js"></script>
   ```
 - **All theme files are loaded dynamically from CDN.**
 
@@ -36,8 +36,8 @@ Modular, theme-first CSS variable system that works with `data-*` attributes for
 ### 1. Use via CDN (Recommended)
 Add these to your HTML `<head>`:
 ```html
-<link rel="stylesheet" href="https://eneskeremaydin.com.tr/palette.css/palette.css">
-<script src="https://eneskeremaydin.com.tr/palette.css/theme-loader.js"></script>
+<link rel="stylesheet" href="https://eneskeremaydin.github.io/palette.css/palette.css">
+<script src="https://eneskeremaydin.github.io/palette.css/theme-loader.js"></script>
 ```
 
 ### 2. Set Theme Attributes
@@ -64,7 +64,7 @@ Add `data-*` attributes to your `<body>`:
 ---
 
 ## 🌐 GitHub Pages Demo
-- [palette.css Demo Site](https://eneskeremaydin.com.tr/palette.css/site/index.html)
+- [palette.css Demo Site](https://eneskeremaydin.github.io/palette.css/site/index.html)
 - Try all themes and variations live.
 
 ---
@@ -218,7 +218,7 @@ MIT License – see [LICENSE](LICENSE)
 ## 📞 Support & Links
 - [GitHub Issues](https://github.com/EnesKeremAYDIN/palette.css/issues)
 - [GitHub Discussions](https://github.com/EnesKeremAYDIN/palette.css/discussions)
-- [Live Demo](https://eneskeremaydin.com.tr/palette.css/site/index.html)
+- [Live Demo](https://eneskeremaydin.github.io/palette.css/site/index.html)
 
 ---
 
